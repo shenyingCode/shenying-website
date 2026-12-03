@@ -24,7 +24,6 @@ export default function Footer() {
           <ul>
             <li><a href={`tel:${company.phone}`}>{company.phone}</a></li>
             <li><a href={`mailto:${company.email}`}>{company.email}</a></li>
-            <li>{company.website}</li>
           </ul>
         </div>
       </div>

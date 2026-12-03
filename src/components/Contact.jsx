@@ -46,7 +46,6 @@ export default function Contact() {
             <ContactItem icon="pin" label="Địa chỉ">{company.address}</ContactItem>
             <ContactItem icon="phone" label="Điện thoại"><a href={`tel:${company.phone}`}>{company.phone}</a></ContactItem>
             <ContactItem icon="mail" label="Email"><a href={`mailto:${company.email}`}>{company.email}</a></ContactItem>
-            <ContactItem icon="globe" label="Website">{company.website}</ContactItem>
           </div>
 
           <form className="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" onSubmit={onSubmit}>

@@ -3,7 +3,6 @@ export const company = {
   legalName: 'Công ty TNHH Công nghệ Bảo vệ Môi trường Shenying Việt Nam',
   phone: '0977549719',
   email: 'phamnguyentuanh.saleshenyingvn@gmail.com',
-  website: 'www.shenyingvn.com',
   address: 'Số 18, đường 27, phường An Lạc, thành phố Hồ Chí Minh, Việt Nam',
   addressShort: 'Số 18, đường 27, phường An Lạc, TP. Hồ Chí Minh',
 }
